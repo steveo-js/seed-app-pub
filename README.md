@@ -2,9 +2,9 @@
 
 A native macOS application for exploring, deploying, and stress-testing AI systems across multiple cloud providers. Connect to **Amazon Bedrock** or **Azure AI Foundry** — all from one tool, with your credentials staying on your machine.
 
-**Latest Version:** v0.1.375
+**Latest Version:** v0.1.376
 
-[Download SEED-0.1.375-arm64.dmg](https://github.com/steveo-js/seed-app-pub/releases/download/v0.1.375/SEED-0.1.375-arm64.dmg)
+[Download SEED-0.1.376-arm64.dmg](https://github.com/steveo-js/seed-app-pub/releases/download/v0.1.376/SEED-0.1.376-arm64.dmg)
 
 ---
 
@@ -57,6 +57,7 @@ Pre-built scenario templates that stand up realistic multi-agent environments fo
 
 | Version | Date | Changes |
 |---------|------|---------|
+| v0.1.376 | December 1, 2026 | Reworked Agents page: top toolbar, Quick Suite gets its own view, scenario ⋮ menu visible again |
 | v0.1.375 | December 1, 2026 | Claude via Messages API in AgentCore Runtime agents, AWS console invokes fixed, scenario delete removes AgentCore agents |
 | v0.1.374 | December 1, 2026 | Amazon Quick Suite scenarios, Bedrock model swaps (Sonnet 4.6, Mistral Large 3), AgentCore Gateway 1010 fix |
 | v0.1.373 | November 13, 2026 | Endpoints scenarios (Shadow AI discovery, A copied skill spreads) and saved fleets; three-step Populate Data; JetScanner, coding-agent, browser and Kubernetes parity; malicious skills checked against the real analyzer; more realistic machines and agent replies |
