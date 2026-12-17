@@ -2,9 +2,9 @@
 
 A native macOS application for exploring, deploying, and stress-testing AI systems across multiple cloud providers. Connect to **Amazon Bedrock** or **Azure AI Foundry** — all from one tool, with your credentials staying on your machine.
 
-**Latest Version:** v0.1.379
+**Latest Version:** v0.1.380
 
-[Download SEED-0.1.379-arm64.dmg](https://github.com/steveo-js/seed-app-pub/releases/download/v0.1.379/SEED-0.1.379-arm64.dmg)
+[Download SEED-0.1.380-arm64.dmg](https://github.com/steveo-js/seed-app-pub/releases/download/v0.1.380/SEED-0.1.380-arm64.dmg)
 
 ---
 
@@ -57,6 +57,7 @@ Pre-built scenario templates that stand up realistic multi-agent environments fo
 
 | Version | Date | Changes |
 |---------|------|---------|
+| v0.1.380 | December 17, 2026 | New Help → AWS Permissions section: every AWS permission SEED needs, labelled required/optional by feature, with a copyable least-privilege IAM policy |
 | v0.1.379 | December 6, 2026 | Endpoints restored (scenarios, saved fleets and three-step Populate Data were missing from v0.1.374–378) and updated for JetStream 2026.11.30: Showcase by default, client generations, JetControl-only scans, live Endpoint Runtime decisions, Kiro, Cline and Gemini CLI hooks, tenant browser policy and trusted MCP catalog; OpenShell gateway setup (coming soon) |
 | v0.1.378 | December 3, 2026 | Enterprise-scale Quick Suite scenarios: 5 datasets (~5k rows), Topics, 3 KBs, 3 spaces, Comprehend/Textract/Bedrock connectors, 5 agents and skill packages per scenario |
 | v0.1.377 | December 1, 2026 | Open in AWS Console now opens AgentCore agents in the AgentCore console |
